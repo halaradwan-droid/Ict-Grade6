@@ -1,0 +1,6 @@
+{
+  "name": "ICT 3D Adventure Academy",
+  "description": "Bilingual (Arabic & English) 3D interactive Grade 6 ICT learning academy featuring 12 lessons with detailed explanations, mind maps, 30 educational games, and an AI Study Tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
